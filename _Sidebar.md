@@ -1,9 +1,7 @@
-  * Getting Started
-  * Installation
-  * <Details><Summary>Usage</Summary>
+<Details><Summary><b>Usage</b></Summary>
 
-    * Example One
-    * Example Two
-    * Example Three
+## Example One
+* Example Two
+* Example Three
+
 </Details>
-  * Roadmap
