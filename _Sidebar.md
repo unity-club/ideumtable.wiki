@@ -1,6 +1,6 @@
 <Details><Summary><b>Usage</b></Summary>
 
-## Example One
+* Example One
 * Example Two
 * Example Three
 
